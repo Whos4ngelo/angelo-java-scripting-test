@@ -1,0 +1,72 @@
+body {
+  background-color: black;
+  color: white;
+  font-family: 'Super Malibu', cursive;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  flex-direction: column;
+  text-align: center;
+  overflow: hidden;
+  margin: 0;
+}
+
+button {
+  background-color: white;
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 5px;
+  border-radius: 5px;
+  transition: 0.3s;
+  font-family: 'Super Malibu', cursive;
+}
+
+button:hover {
+  background-color: #444;
+  color: white;
+}
+
+#message {
+  font-size: 36px;
+  white-space: pre-wrap;
+  line-height: 1.5;
+  opacity: 0;
+  animation: fadeIn 2s ease-in forwards;
+  z-index: 2;
+}
+
+#credits {
+  margin-top: 20px;
+  font-size: 14px;
+  opacity: 0;
+  animation: fadeOutCredits 5s ease-in-out 3s forwards;
+  color: #888;
+}
+
+#repeatBtn {
+  background-color: white;
+  color: black;
+  border: none;
+  padding: 10px 25px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 6px;
+  margin-top: 30px;
+  opacity: 0;
+  transition: opacity 1s ease-in;
+  font-family: 'Super Malibu', cursive;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+@keyframes fadeOutCredits {
+  0%   { opacity: 0; }
+  50%  { opacity: 1; }
+  100% { opacity: 0; }
+}
